@@ -1,0 +1,61 @@
+/* ==========================================================================
+   1. GLOBAL & BASE STYLES OF THE PAGE AND THE MAIN HEADING
+   ========================================================================= */
+body {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+h1,
+h2 {
+  color: #ad462f;
+}
+
+/* ==========================================================================
+   2. LAYOUT STYLES (Header, Footer, and Navigation)
+   ========================================================================= */
+header,
+footer {
+  background-color: #26211c;
+  color: #ffffff;
+}
+
+/*The navigation menu style*/
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #f7d5c0;
+  text-decoration: underline;
+}
+
+/* Footer links rule */
+footer a {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+footer a:hover {
+  color: #f7d5c0;
+  text-decoration: none;
+}
+
+/* ==========================================================================
+   3. CLASS-BASED COMPONENT STYLES
+   ========================================================================= */
+.brand {
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.tagline {
+  font-style: italic;
+  color: #544438;
+}
+
+.price {
+  color: #c24629;
+  font-weight: bold;
+}
