@@ -34,11 +34,152 @@
           src="images/order-bakery.png"
           alt="The order form for Maison Sarah Online Bakery."
         />
-        <h1>Place Your Order</h1>
+        <h1>Place Your Order Here</h1>
         <p>
-          Our convenient online pre-order form is coming soon to help you skip
-          the morning rush lines! Follow our instagram stories our latest
-          updates.
+          Our convenient online pre-order form is here to help you skip morning rush hours, <br />
+          fill out the form below and select your order for same day pick-up.
+  
+    <!-- Creating a form for pre-order here -->
+       
+  <form action="#" method="post">
+  <fieldset>
+    <legend>Pick Up Details:</legend>
+
+    <label for="name">Full Name:</label>
+    <input class="field" type="text" id="name" name="name" placeholder="Jane Doe" required />
+
+    <label for="email">Email ID:</label>
+    <input class="field" type="email" id="email" name="email" placeholder="jane@example.com" required />
+  </fieldset>
+
+    <!-- Pick up Day and Time with choices -->
+  <fieldset>
+    <legend>Pick Up Day &amp; Time:</legend>
+
+    <div class="choice">
+      <input type="radio" id="day-mon" name="pickup-day" value="Monday" />
+      <label for="day-mon">Monday</label>
+    </div>
+    <div class="choice">
+      <input type="radio" id="day-tue" name="pickup-day" value="Tuesday" />
+      <label for="day-tue">Tuesday</label>
+    </div>
+    <div class="choice">
+      <input type="radio" id="day-wed" name="pickup-day" value="Wednesday" />
+      <label for="day-wed">Wednesday</label>
+    </div>
+    <div class="choice">
+      <input type="radio" id="day-thu" name="pickup-day" value="Thursday" />
+      <label for="day-thu">Thursday</label>
+    </div>
+    <div class="choice">
+      <input type="radio" id="day-fri" name="pickup-day" value="Friday" />
+      <label for="day-fri">Friday</label>
+    </div>
+    <div class="choice">
+      <input type="radio" id="day-sat" name="pickup-day" value="Saturday" checked />
+      <label for="day-sat">Saturday</label>
+    </div>
+
+     <!-- Pickup time with drop down menu with select -->
+    <label for="pickup-time">Pickup Time:</label>
+    <select class="field" id="pickup-time" name="pickup-time">
+       <option value="7am">07:00 AM</option>
+        <option value="8am">08:00 AM</option>
+      <option value="9am">09:00 AM</option>
+       <option value="10am">10:00 AM</option>
+       <option value="11am">11:00 AM</option>
+      <option value="12pm">12:00 PM</option>
+       <option value="1pm">01:00 PM</option>
+        <option value="2pm">02:00 PM</option>
+      <option value="3pm">03:00 PM</option>
+       <option value="4pm">04:00 PM</option>
+      <option value="5pm">05:00 PM</option>
+       <option value="6pm">06:00 PM</option>
+        <option value="7pm">07:00 PM</option>
+    </select>
+  </fieldset>
+
+   <!-- Add all items here from our menu as choice checkbox -->
+  <fieldset>
+    <legend>Select Your Order:</legend>
+      <!-- Breakfast Pastries Items-->
+    <div class="choice">
+      <input type="checkbox" id="item-croissant" name="order" value="Butter Croissant" />
+      <label for="item-croissant">Butter Croissant</label>
+    </div>
+     <div class="choice">
+      <input type="checkbox" id="item-almondcroissant" name="order" value="Almond Croissant" />
+      <label for="item-almondcroissant">Almond Croissant</label>
+    </div>
+    <div class="choice">
+      <input type="checkbox" id="item-cinnamon" name="order" value="Cinnamon Roll" />
+      <label for="item-cinnamon">Cinnamon Roll</label>
+    </div>
+    <div class="choice">
+      <input type="checkbox" id="item-bread" name="order" value="German Bread" />
+      <label for="item-bread">German Bread</label>
+    </div>
+  <div class="choice">
+      <input type="checkbox" id="item-cheesecake" name="order" value="Cheese Cake" />
+      <label for="item-cheesecake">Cheese Cake</label>
+    </div>
+    <div class="choice">
+      <input type="checkbox" id="item-wkcheesecake" name="order" value="Weekend Cheese Cake" />
+      <label for="item-wkcheesecake">Weekend Cheese Cake</label>
+    </div>
+
+      <!-- Sandwiches Items-->
+    <div class="choice">
+      <input type="checkbox" id="item-veggiesandwich" name="order" value="Veggie Sandwich" />
+      <label for="item-veggiesandwich">Veggie Sandwich</label>
+    </div>
+    <div class="choice">
+      <input type="checkbox" id="item-vegansandwich" name="order" value="Vegan Falafel Sandwich" />
+      <label for="item-vegansandwich">Vegan Falafel Sandwich</label>
+    </div>
+    <div class="choice">
+      <input type="checkbox" id="item-eggdrop" name="order" value="Egg Drop Sandwich" />
+      <label for="item-eggdrop">Egg Drop Sandwich</label>
+    </div>
+  <div class="choice">
+      <input type="checkbox" id="item-paninisandwich" name="order" value="Panini Sandwich" />
+      <label for="item-paninisandwich">Panini Sandwich</label>
+    </div>
+      <!-- Hot Beverages Items-->
+    <div class="choice">
+      <input type="checkbox" id="item-espresso" name="order" value="Espresso" />
+      <label for="item-espresso">Espresso</label>
+    </div>
+    <div class="choice">
+      <input type="checkbox" id="item-cappuccino" name="order" value="Cappuccino" />
+      <label for="item-cappuccino">Cappuccino</label>
+    </div>
+    <div class="choice">
+      <input type="checkbox" id="item-lattemacchiato" name="order" value="Latte Macchiato" />
+      <label for="item-lattemacchiato">Latte Macchiato</label>
+    </div>
+  <div class="choice">
+      <input type="checkbox" id="item-vanillabeanlatte" name="order" value="Vanilla Bean Latte " />
+      <label for="item-vanillabeanlatte">Vanilla Bean Latte </label>
+    </div>
+    <div class="choice">
+      <input type="checkbox" id="item-matchagreentea" name="order" value="Matcha Green Tea" />
+      <label for="item-matchagreentea">Matcha Green Tea</label>
+    </div>
+        <div class="choice">
+      <input type="checkbox" id="item-matchalatte" name="order" value="Matcha Latte Special" />
+      <label for="item-matchalatte">Matcha Latte Special</label>
+    </div>
+
+     <!--Any comments or notes with order -->
+    <label for="notes">Notes</label>
+    <textarea class="field" id="notes" name="notes" placeholder="Any allergies or special requests?"></textarea>
+  </fieldset>
+
+   <!-- Order Now Button -->
+   <button type="submit">Place Order Now</button>
+</form>
         </p>
       </div>
     </main>
