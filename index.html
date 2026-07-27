@@ -16,57 +16,64 @@
   </head>
   <body>
     <header>
-      <!-- Add the .brand class here -->
-      <span class="brand">Maison Sarah</span>
-      <!-- The main navigation goes here and stays same on all pages in header section -->
-      <nav>
-        <a href="index.html">Home</a>
-        <a href="menu.html">Menu</a>
-        <a href="order.html">Order</a>
-      </nav>
+      <div class="container header-bar">
+        <!-- Add the .brand class here -->
+        <span class="brand">Maison Sarah</span>
+        <!-- The main navigation goes here and stays same on all pages in header section -->
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="order.html">Order</a>
+        </nav>
+      </div>
     </header>
-
     <main>
-      <h1>Welcome to Maison Sarah</h1>
-      <p>
-        Here you can find the comforting aroma of
-        <em>handmade bread and pastries</em> which invites you inside. <br />
-        Every single morning, Sarah and her dedicated team pour their passion
-        into baking fresh, artisanal goods from scratch,<br />
-        ensuring that you always receive the
-        <strong>warmest welcome and the highest quality treats</strong> to start
-        your day perfectly.
-      </p>
-      <!-- Adding the main image here for the bakery site -->
-      <img
-        src="images/hero-bakery.png"
-        alt="The counter of Maison Sarah with fresh loaves stacked on wooden shelves."
-        width="1253"
-        height="659"
-      />
-
-      <section>
-        <h2>Find Us</h2>
-        <address>
-          Maison Sarah<br />
-          31200 Alexandarplatz<br />
-          Berlin, DE
-        </address>
+      <div class="container">
+        <h1>Welcome to Maison Sarah</h1>
         <p>
-          View our location on
-          <a href="https://google.com" target="_blank" rel="noopener noreferrer"
-            >Google Maps</a
-          >.
+          Here you can find the comforting aroma of
+          <em>handmade bread and pastries</em> which invites you inside. <br />
+          Every single morning, Sarah and her dedicated team pour their passion
+          into baking fresh, artisanal goods from scratch,<br />
+          ensuring that you always receive the
+          <strong>warmest welcome and the highest quality treats</strong> to
+          start your day perfectly.
         </p>
-      </section>
+        <!-- Adding the main image here for the bakery site -->
+        <img
+          class="hero"
+          src="images/hero-bakery.png"
+          alt="The counter of Maison Sarah with fresh loaves stacked on wooden shelves."
+        />
+
+        <section>
+          <h2>Find Us</h2>
+          <address>
+            Maison Sarah<br />
+            31200 Alexandarplatz<br />
+            Berlin, DE
+          </address>
+          <p>
+            View our location on
+            <a
+              href="https://google.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Google Maps</a
+            >.
+          </p>
+        </section>
+      </div>
     </main>
     <!-- The footer contains the social media links -->
     <footer>
-      <a href="https://www.instagram.com" target="_blank" rel="noopener">
-        Follow us on Instagram</a
-      >
+      <div class="container">
+        <a href="https://www.instagram.com" target="_blank" rel="noopener">
+          Follow us on Instagram</a
+        >
 
-      <p>&copy; 2026 Maison Sarah. All rights reserved.</p>
+        <p>&copy; 2026 Maison Sarah. All rights reserved.</p>
+      </div>
     </footer>
   </body>
 </html>

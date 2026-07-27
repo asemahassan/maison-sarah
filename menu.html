@@ -15,81 +15,122 @@
   </head>
   <body>
     <header>
-      <!-- Add the .brand class here -->
-      <span class="brand">Maison Sarah</span>
-      <!-- The main navigation goes here and stays same on all pages in header section -->
-      <nav>
-        <a href="index.html">Home</a>
-        <a href="menu.html">Menu</a>
-        <a href="order.html">Order</a>
-      </nav>
+      <div class="container header-bar">
+        <!-- Add the .brand class here -->
+        <span class="brand">Maison Sarah</span>
+        <!-- The main navigation goes here and stays same on all pages in header section -->
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="order.html">Order</a>
+        </nav>
+      </div>
     </header>
-
     <main>
-      <!-- This section contains the menu items -->
-      <section>
-        <!-- Adding the  page image here for the bakery menu -->
-        <img
-          src="images/menu-bakery.png"
-          alt="The menu of Maison Sarah bakery."
-          width="1253"
-          height="659"
-        />
+      <div class="container">
+        <!-- This section contains the menu items -->
+        <section>
+          <!-- Adding the  page image here for the bakery menu -->
+          <img
+            class="hero"
+            src="images/menu-bakery.png"
+            alt="The menu of Maison Sarah bakery."
+          />
 
-        <p>
-          <strong>"Everything here</strong> was once dough
-          <em>before sunrise"</em>.
-        </p>
-        <p class="tagline">
-          Welcome to our kitchen, where every recipe is a piece of
-          <em>tradition baked</em> fresh just for you. <br />Take a moment to
-          explore our hand-crafted selection, and we warmly hope you find the
-          <strong>perfect treat to brighten your day.</strong>
-        </p>
+          <p>
+            <strong>"Everything here</strong> was once dough
+            <em>before sunrise"</em>.
+          </p>
+          <p class="tagline">
+            Welcome to our kitchen, where every recipe is a piece of
+            <em>tradition baked</em> fresh just for you. <br />Take a moment to
+            explore our hand-crafted selection, and we warmly hope you find the
+            <strong>perfect treat to brighten your day.</strong>
+          </p>
 
-        <h1>Classics</h1>
-        <ul>
-          <li>
-            <h2>Breakfast Pastries</h2>
-            <ul>
-              <li>Butter Croissant - <span class="price">€1.80</span></li>
-              <li>Cinnamon Roll - <span class="price">€2.00</span></li>
-              <li>German Bread - <span class="price">€2.80</span></li>
-              <li>Cheese Cake - <span class="price">€2.00</span></li>
-            </ul>
-          </li>
-          <li>
-            <h2>Sandwiches</h2>
-            <ul>
-              <li>Veggie Sandwich - <span class="price">€3.50</span></li>
-              <li>
-                Vegan &amp; Falafel Sandwich - <span class="price">€7.00</span>
-              </li>
-              <li>Egg Drop Sandwich - <span class="price">€6.50</span></li>
-              <li>Panini &amp; Sandwich - <span class="price">€7.00</span></li>
-            </ul>
-          </li>
-          <li>
-            <h2>Hot Beverages</h2>
-            <ul>
-              <li>Espresso - <span class="price">€1.99</span></li>
-              <li>Cappuccino - <span class="price">€2.99</span></li>
-              <li>Latte Macchiato - <span class="price">€4.99</span></li>
-              <li>Vanilla Bean Latte - <span class="price">€3.75</span></li>
-              <li>Matcha Green Tea - <span class="price">€4.99</span></li>
-            </ul>
-          </li>
-        </ul>
-      </section>
+          <h1>Classics</h1>
+          <ul>
+            <li>
+              <h2>Breakfast Pastries</h2>
+              <ul>
+                <li>Butter Croissant - <span class="price">€1.80</span></li>
+                <li>Cinnamon Roll - <span class="price">€2.00</span></li>
+                <li>German Bread - <span class="price">€2.80</span></li>
+                <li>Cheese Cake - <span class="price">€2.00</span></li>
+              </ul>
+            </li>
+            <li>
+              <h2>Sandwiches</h2>
+              <ul>
+                <li>Veggie Sandwich - <span class="price">€3.50</span></li>
+                <li>
+                  Vegan &amp; Falafel Sandwich -
+                  <span class="price">€7.00</span>
+                </li>
+                <li>Egg Drop Sandwich - <span class="price">€6.50</span></li>
+                <li>
+                  Panini &amp; Sandwich - <span class="price">€7.00</span>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <h2>Hot Beverages</h2>
+              <ul>
+                <li>Espresso - <span class="price">€1.99</span></li>
+                <li>Cappuccino - <span class="price">€2.99</span></li>
+                <li>Latte Macchiato - <span class="price">€4.99</span></li>
+                <li>Vanilla Bean Latte - <span class="price">€3.75</span></li>
+                <li>Matcha Green Tea - <span class="price">€4.99</span></li>
+              </ul>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Weekend specials section -->
+        <section>
+          <h2>Weekend Specials</h2>
+
+          <div class="card-row">
+            <article class="card">
+              <img
+                src="images/almond-croissant.jpg"
+                alt="A flaky almond croissant dusted with powdered sugar on a wooden board."
+              />
+              <h3>Almond Croissant</h3>
+              <p class="price">€2.50</p>
+            </article>
+
+            <article class="card">
+              <img
+                src="images/cheese-cake.jpg"
+                alt="A slice of German cheesecake on a white plate with a fork beside it."
+              />
+              <h3>Weekend Cheese Cake</h3>
+              <p class="price">€2.30</p>
+            </article>
+
+            <article class="card">
+              <img
+                src="images/matcha-latte.jpg"
+                alt="A matcha green tea latte with visible foam in a clear glass cup."
+              />
+              <h3>Matcha Green Tea Special</h3>
+              <p class="price">€4.50</p>
+            </article>
+          </div>
+        </section>
+      </div>
     </main>
 
     <!-- The footer contains the social media links -->
     <footer>
-      <a href="https://www.instagram.com" target="_blank" rel="noopener">
-        Follow us on Instagram</a
-      >
+      <div class="container">
+        <a href="https://www.instagram.com" target="_blank" rel="noopener">
+          Follow us on Instagram</a
+        >
 
-      <p>&copy; 2026 Maison Sarah. All rights reserved.</p>
+        <p>&copy; 2026 Maison Sarah. All rights reserved.</p>
+      </div>
     </footer>
   </body>
 </html>
