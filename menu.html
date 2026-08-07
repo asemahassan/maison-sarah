@@ -1,12 +1,22 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <!-- Adding google fonts connection -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Menu - Maison Sarah</title>
   </head>
   <body>
     <header>
+      <!-- Add the .brand class here -->
+      <span class="brand">Maison Sarah</span>
       <!-- The main navigation goes here and stays same on all pages in header section -->
       <nav>
         <a href="index.html">Home</a>
@@ -30,7 +40,7 @@
           <strong>"Everything here</strong> was once dough
           <em>before sunrise"</em>.
         </p>
-        <p>
+        <p class="tagline">
           Welcome to our kitchen, where every recipe is a piece of
           <em>tradition baked</em> fresh just for you. <br />Take a moment to
           explore our hand-crafted selection, and we warmly hope you find the
@@ -42,29 +52,31 @@
           <li>
             <h2>Breakfast Pastries</h2>
             <ul>
-              <li>Butter Croissant - <span>€1.80</span></li>
-              <li>Cinnamon Roll - <span>€2.00</span></li>
-              <li>German Bread - <span>€2.80</span></li>
-              <li>Cheese Cake - <span>€2.00</span></li>
+              <li>Butter Croissant - <span class="price">€1.80</span></li>
+              <li>Cinnamon Roll - <span class="price">€2.00</span></li>
+              <li>German Bread - <span class="price">€2.80</span></li>
+              <li>Cheese Cake - <span class="price">€2.00</span></li>
             </ul>
           </li>
           <li>
             <h2>Sandwiches</h2>
             <ul>
-              <li>Veggie Sandwich - <span>€3.50</span></li>
-              <li>Vegan &amp; Falafel Sandwich - <span>€7.00</span></li>
-              <li>Egg Drop Sandwich - <span>€6.50</span></li>
-              <li>Panini &amp; Sandwich - <span>€7.00</span></li>
+              <li>Veggie Sandwich - <span class="price">€3.50</span></li>
+              <li>
+                Vegan &amp; Falafel Sandwich - <span class="price">€7.00</span>
+              </li>
+              <li>Egg Drop Sandwich - <span class="price">€6.50</span></li>
+              <li>Panini &amp; Sandwich - <span class="price">€7.00</span></li>
             </ul>
           </li>
           <li>
             <h2>Hot Beverages</h2>
             <ul>
-              <li>Espresso - <span>€1.99</span></li>
-              <li>Cappuccino - <span>€2.99</span></li>
-              <li>Latte Macchiato - <span>€4.99</span></li>
-              <li>Vanilla Bean Latte - <span>€3.75</span></li>
-              <li>Matcha Green Tea - <span>€4.99</span></li>
+              <li>Espresso - <span class="price">€1.99</span></li>
+              <li>Cappuccino - <span class="price">€2.99</span></li>
+              <li>Latte Macchiato - <span class="price">€4.99</span></li>
+              <li>Vanilla Bean Latte - <span class="price">€3.75</span></li>
+              <li>Matcha Green Tea - <span class="price">€4.99</span></li>
             </ul>
           </li>
         </ul>
